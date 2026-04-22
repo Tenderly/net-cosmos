@@ -25,11 +25,11 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/ethereum/go-ethereum/accounts/keystore"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/console/prompt"
-	"github.com/ethereum/go-ethereum/p2p/dnsdisc"
-	"github.com/ethereum/go-ethereum/p2p/enode"
+	"github.com/tenderly/net-cosmos/accounts/keystore"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/console/prompt"
+	"github.com/tenderly/net-cosmos/p2p/dnsdisc"
+	"github.com/tenderly/net-cosmos/p2p/enode"
 	"github.com/urfave/cli/v2"
 )
 

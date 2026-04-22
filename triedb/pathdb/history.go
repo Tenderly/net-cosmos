@@ -25,11 +25,11 @@ import (
 	"slices"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/core/rawdb"
+	"github.com/tenderly/net-cosmos/crypto"
+	"github.com/tenderly/net-cosmos/ethdb"
+	"github.com/tenderly/net-cosmos/log"
 )
 
 // State history records the state changes involved in executing a block. The

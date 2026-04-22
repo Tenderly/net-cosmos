@@ -17,10 +17,10 @@
 package blobpool
 
 import (
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/state"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/core/state"
+	"github.com/tenderly/net-cosmos/core/types"
+	"github.com/tenderly/net-cosmos/params"
 )
 
 // BlockChain defines the minimal set of methods needed to back a blob pool with

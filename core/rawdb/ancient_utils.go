@@ -20,8 +20,8 @@ import (
 	"fmt"
 	"path/filepath"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/ethdb"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/ethdb"
 )
 
 type tableSize struct {

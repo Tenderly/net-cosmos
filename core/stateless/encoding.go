@@ -19,8 +19,8 @@ package stateless
 import (
 	"io"
 
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-cosmos/core/types"
+	"github.com/tenderly/net-cosmos/rlp"
 )
 
 // toExtWitness converts our internal witness representation to the consensus one.

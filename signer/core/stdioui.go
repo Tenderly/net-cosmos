@@ -19,9 +19,9 @@ package core
 import (
 	"context"
 
-	"github.com/ethereum/go-ethereum/internal/ethapi"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-cosmos/internal/ethapi"
+	"github.com/tenderly/net-cosmos/log"
+	"github.com/tenderly/net-cosmos/rpc"
 )
 
 type StdIOUI struct {

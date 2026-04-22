@@ -24,12 +24,12 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/core/rawdb"
+	"github.com/tenderly/net-cosmos/crypto"
+	"github.com/tenderly/net-cosmos/ethdb"
+	"github.com/tenderly/net-cosmos/log"
+	"github.com/tenderly/net-cosmos/rlp"
 	"golang.org/x/sync/errgroup"
 )
 

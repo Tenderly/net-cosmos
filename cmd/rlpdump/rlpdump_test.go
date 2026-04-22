@@ -22,8 +22,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/hexutil"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/common/hexutil"
 )
 
 func TestRoundtrip(t *testing.T) {

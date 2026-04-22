@@ -24,14 +24,14 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/hexutil"
-	"github.com/ethereum/go-ethereum/eth"
-	"github.com/ethereum/go-ethereum/eth/catalyst"
-	"github.com/ethereum/go-ethereum/eth/ethconfig"
-	"github.com/ethereum/go-ethereum/internal/utesting"
-	"github.com/ethereum/go-ethereum/node"
-	"github.com/ethereum/go-ethereum/p2p"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/common/hexutil"
+	"github.com/tenderly/net-cosmos/eth"
+	"github.com/tenderly/net-cosmos/eth/catalyst"
+	"github.com/tenderly/net-cosmos/eth/ethconfig"
+	"github.com/tenderly/net-cosmos/internal/utesting"
+	"github.com/tenderly/net-cosmos/node"
+	"github.com/tenderly/net-cosmos/p2p"
 )
 
 func makeJWTSecret(t *testing.T) (string, [32]byte, error) {

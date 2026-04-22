@@ -23,14 +23,14 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ethereum/go-ethereum/beacon/params"
-	"github.com/ethereum/go-ethereum/beacon/types"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/lru"
-	"github.com/ethereum/go-ethereum/common/mclock"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-cosmos/beacon/params"
+	"github.com/tenderly/net-cosmos/beacon/types"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/common/lru"
+	"github.com/tenderly/net-cosmos/common/mclock"
+	"github.com/tenderly/net-cosmos/core/rawdb"
+	"github.com/tenderly/net-cosmos/ethdb"
+	"github.com/tenderly/net-cosmos/log"
 )
 
 var (

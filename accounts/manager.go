@@ -21,8 +21,8 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/event"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/event"
 )
 
 // managerSubBufferSize determines how many incoming wallet events

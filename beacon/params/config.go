@@ -26,10 +26,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/ethereum/go-ethereum/beacon/merkle"
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/hexutil"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-cosmos/beacon/merkle"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/common/hexutil"
+	"github.com/tenderly/net-cosmos/log"
 	"gopkg.in/yaml.v3"
 )
 

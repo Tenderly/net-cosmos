@@ -20,11 +20,11 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/ethereum/go-ethereum/consensus"
-	"github.com/ethereum/go-ethereum/core/state"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/trie"
+	"github.com/tenderly/net-cosmos/consensus"
+	"github.com/tenderly/net-cosmos/core/state"
+	"github.com/tenderly/net-cosmos/core/types"
+	"github.com/tenderly/net-cosmos/params"
+	"github.com/tenderly/net-cosmos/trie"
 )
 
 // BlockValidator is responsible for validating block headers, uncles and

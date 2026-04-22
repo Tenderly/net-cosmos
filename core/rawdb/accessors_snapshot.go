@@ -19,9 +19,9 @@ package rawdb
 import (
 	"encoding/binary"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/ethdb"
+	"github.com/tenderly/net-cosmos/log"
 )
 
 // ReadSnapshotDisabled retrieves if the snapshot maintenance is disabled.

@@ -23,8 +23,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/ethereum/go-ethereum/signer/core/apitypes"
-	"github.com/ethereum/go-ethereum/signer/fourbyte"
+	"github.com/tenderly/net-cosmos/signer/core/apitypes"
+	"github.com/tenderly/net-cosmos/signer/fourbyte"
 )
 
 func init() {

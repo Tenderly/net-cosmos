@@ -7,8 +7,8 @@ import (
 	"errors"
 	"math/big"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/hexutil"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/common/hexutil"
 )
 
 var _ = (*headerMarshaling)(nil)

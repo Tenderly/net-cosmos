@@ -20,9 +20,9 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/rawdb"
-	"github.com/ethereum/go-ethereum/triedb/hashdb"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/core/rawdb"
+	"github.com/tenderly/net-cosmos/triedb/hashdb"
 )
 
 // TestDatabasePreimages tests the preimage functionality of the trie database.

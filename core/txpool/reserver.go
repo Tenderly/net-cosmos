@@ -21,9 +21,9 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/metrics"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/log"
+	"github.com/tenderly/net-cosmos/metrics"
 )
 
 var (

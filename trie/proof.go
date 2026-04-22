@@ -21,10 +21,10 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/ethdb"
-	"github.com/ethereum/go-ethereum/log"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/crypto"
+	"github.com/tenderly/net-cosmos/ethdb"
+	"github.com/tenderly/net-cosmos/log"
 )
 
 // Prove constructs a merkle proof for key. The result contains all encoded nodes

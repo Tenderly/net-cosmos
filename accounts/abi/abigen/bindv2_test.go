@@ -22,8 +22,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/accounts/abi"
-	"github.com/ethereum/go-ethereum/crypto"
+	"github.com/tenderly/net-cosmos/accounts/abi"
+	"github.com/tenderly/net-cosmos/crypto"
 )
 
 type bindV2Test struct {

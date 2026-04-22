@@ -24,10 +24,10 @@ import (
 	"math/big"
 	"slices"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/crypto/kzg4844"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/crypto/kzg4844"
+	"github.com/tenderly/net-cosmos/params"
+	"github.com/tenderly/net-cosmos/rlp"
 	"github.com/holiman/uint256"
 )
 

@@ -19,8 +19,8 @@ package history
 import (
 	"fmt"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/params"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/params"
 )
 
 // HistoryMode configures history pruning.

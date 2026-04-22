@@ -17,8 +17,8 @@
 package types
 
 import (
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/crypto"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/crypto"
 )
 
 var (

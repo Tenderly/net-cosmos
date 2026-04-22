@@ -19,9 +19,9 @@ package state
 import (
 	"maps"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/trie/trienode"
-	"github.com/ethereum/go-ethereum/triedb"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/trie/trienode"
+	"github.com/tenderly/net-cosmos/triedb"
 )
 
 // contractCode represents a contract code with associated metadata.

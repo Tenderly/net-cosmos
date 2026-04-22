@@ -21,14 +21,14 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/ethereum/go-ethereum/common/hexutil"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/internal/debug"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/p2p"
-	"github.com/ethereum/go-ethereum/p2p/discover"
-	"github.com/ethereum/go-ethereum/p2p/enode"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-cosmos/common/hexutil"
+	"github.com/tenderly/net-cosmos/crypto"
+	"github.com/tenderly/net-cosmos/internal/debug"
+	"github.com/tenderly/net-cosmos/log"
+	"github.com/tenderly/net-cosmos/p2p"
+	"github.com/tenderly/net-cosmos/p2p/discover"
+	"github.com/tenderly/net-cosmos/p2p/enode"
+	"github.com/tenderly/net-cosmos/rpc"
 )
 
 // apis returns the collection of built-in RPC APIs.

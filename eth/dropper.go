@@ -22,11 +22,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/mclock"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/metrics"
-	"github.com/ethereum/go-ethereum/p2p"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/common/mclock"
+	"github.com/tenderly/net-cosmos/log"
+	"github.com/tenderly/net-cosmos/metrics"
+	"github.com/tenderly/net-cosmos/p2p"
 )
 
 const (

@@ -21,10 +21,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ethereum/go-ethereum/beacon/params"
-	"github.com/ethereum/go-ethereum/beacon/types"
-	"github.com/ethereum/go-ethereum/common/mclock"
-	"github.com/ethereum/go-ethereum/ethdb/memorydb"
+	"github.com/tenderly/net-cosmos/beacon/params"
+	"github.com/tenderly/net-cosmos/beacon/types"
+	"github.com/tenderly/net-cosmos/common/mclock"
+	"github.com/tenderly/net-cosmos/ethdb/memorydb"
 )
 
 var (

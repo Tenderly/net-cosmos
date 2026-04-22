@@ -25,11 +25,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ethereum/go-ethereum/core"
-	"github.com/ethereum/go-ethereum/core/forkid"
-	"github.com/ethereum/go-ethereum/p2p/enr"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-cosmos/core"
+	"github.com/tenderly/net-cosmos/core/forkid"
+	"github.com/tenderly/net-cosmos/p2p/enr"
+	"github.com/tenderly/net-cosmos/params"
+	"github.com/tenderly/net-cosmos/rlp"
 	"github.com/urfave/cli/v2"
 )
 

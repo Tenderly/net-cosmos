@@ -25,12 +25,12 @@ import (
 	"time"
 
 	"github.com/davecgh/go-spew/spew"
-	"github.com/ethereum/go-ethereum/crypto"
-	"github.com/ethereum/go-ethereum/eth/protocols/eth"
-	"github.com/ethereum/go-ethereum/eth/protocols/snap"
-	"github.com/ethereum/go-ethereum/p2p"
-	"github.com/ethereum/go-ethereum/p2p/rlpx"
-	"github.com/ethereum/go-ethereum/rlp"
+	"github.com/tenderly/net-cosmos/crypto"
+	"github.com/tenderly/net-cosmos/eth/protocols/eth"
+	"github.com/tenderly/net-cosmos/eth/protocols/snap"
+	"github.com/tenderly/net-cosmos/p2p"
+	"github.com/tenderly/net-cosmos/p2p/rlpx"
+	"github.com/tenderly/net-cosmos/rlp"
 )
 
 var (

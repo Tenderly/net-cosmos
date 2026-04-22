@@ -21,8 +21,8 @@ import (
 	"math/big"
 	"testing"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/crypto"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/crypto"
 )
 
 func TestBloom(t *testing.T) {

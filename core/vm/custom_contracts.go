@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"fmt"
 
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-cosmos/common"
 )
 
 // ActivePrecompiles returns the precompiles enabled with the current configuration.

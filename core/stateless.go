@@ -17,18 +17,18 @@
 package core
 
 import (
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/common/lru"
-	"github.com/ethereum/go-ethereum/consensus/beacon"
-	"github.com/ethereum/go-ethereum/consensus/ethash"
-	"github.com/ethereum/go-ethereum/core/state"
-	"github.com/ethereum/go-ethereum/core/stateless"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/core/vm"
-	"github.com/ethereum/go-ethereum/log"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/trie"
-	"github.com/ethereum/go-ethereum/triedb"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/common/lru"
+	"github.com/tenderly/net-cosmos/consensus/beacon"
+	"github.com/tenderly/net-cosmos/consensus/ethash"
+	"github.com/tenderly/net-cosmos/core/state"
+	"github.com/tenderly/net-cosmos/core/stateless"
+	"github.com/tenderly/net-cosmos/core/types"
+	"github.com/tenderly/net-cosmos/core/vm"
+	"github.com/tenderly/net-cosmos/log"
+	"github.com/tenderly/net-cosmos/params"
+	"github.com/tenderly/net-cosmos/trie"
+	"github.com/tenderly/net-cosmos/triedb"
 )
 
 // ExecuteStateless runs a stateless execution based on a witness, verifies

@@ -17,8 +17,8 @@
 package engine
 
 import (
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/rpc"
 )
 
 // EngineAPIError is a standardized error message between consensus and execution

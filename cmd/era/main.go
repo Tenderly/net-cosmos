@@ -27,13 +27,13 @@ import (
 	"strings"
 	"time"
 
-	"github.com/ethereum/go-ethereum/common"
-	"github.com/ethereum/go-ethereum/core/types"
-	"github.com/ethereum/go-ethereum/internal/era"
-	"github.com/ethereum/go-ethereum/internal/ethapi"
-	"github.com/ethereum/go-ethereum/internal/flags"
-	"github.com/ethereum/go-ethereum/params"
-	"github.com/ethereum/go-ethereum/trie"
+	"github.com/tenderly/net-cosmos/common"
+	"github.com/tenderly/net-cosmos/core/types"
+	"github.com/tenderly/net-cosmos/internal/era"
+	"github.com/tenderly/net-cosmos/internal/ethapi"
+	"github.com/tenderly/net-cosmos/internal/flags"
+	"github.com/tenderly/net-cosmos/params"
+	"github.com/tenderly/net-cosmos/trie"
 	"github.com/urfave/cli/v2"
 )
 

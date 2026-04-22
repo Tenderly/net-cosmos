@@ -21,8 +21,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/ethereum/go-ethereum/accounts/keystore"
-	"github.com/ethereum/go-ethereum/cmd/utils"
+	"github.com/tenderly/net-cosmos/accounts/keystore"
+	"github.com/tenderly/net-cosmos/cmd/utils"
 	"github.com/urfave/cli/v2"
 )
 

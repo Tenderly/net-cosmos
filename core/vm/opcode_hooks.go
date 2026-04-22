@@ -16,7 +16,7 @@
 
 package vm
 
-import "github.com/ethereum/go-ethereum/common"
+import "github.com/tenderly/net-cosmos/common"
 
 // OpCodeHooks is a set of hooks that can be used to intercept and modify the
 // behavior of the EVM when executing certain opcodes.

@@ -21,10 +21,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ethereum/go-ethereum"
-	"github.com/ethereum/go-ethereum/core"
-	"github.com/ethereum/go-ethereum/event"
-	"github.com/ethereum/go-ethereum/rpc"
+	"github.com/tenderly/net-cosmos"
+	"github.com/tenderly/net-cosmos/core"
+	"github.com/tenderly/net-cosmos/event"
+	"github.com/tenderly/net-cosmos/rpc"
 )
 
 // DownloaderAPI provides an API which gives information about the current

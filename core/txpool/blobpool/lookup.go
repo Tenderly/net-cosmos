@@ -17,7 +17,7 @@
 package blobpool
 
 import (
-	"github.com/ethereum/go-ethereum/common"
+	"github.com/tenderly/net-cosmos/common"
 )
 
 type txMetadata struct {
